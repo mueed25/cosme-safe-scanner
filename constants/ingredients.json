@@ -1,0 +1,2459 @@
+[
+  {
+    "id": "1",
+    "name": "1,4-Dioxane",
+    "productTypes": ["Shampoos", "Liquid hand and body soaps"],
+    "adverseEffects": "Carcinogen, potential toxic effects",
+    "riskLevel": "4",
+    "searchVariants": [
+      "1,4-dioxane",
+      "1 4 dioxane",
+      "1,4 dioxane",
+      "14 dioxane",
+      "dioxane",
+      "1 4-dioxane"
+    ],
+    "saferAlternatives": [
+      "Decyl Glucoside",
+      "Coco Glucoside",
+      "Lauryl Glucoside",
+      "Caprylyl/Capryl Glucoside",
+      "Sodium Cocoyl Glutamate",
+      "Non-ethoxylated cleansing agents"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Acrylates",
+    "productTypes": ["Artificial nail products"],
+    "adverseEffects": "Potential adverse effects and toxicity",
+    "riskLevel": "3",
+    "searchVariants": [
+      "acrylates",
+      "acrylate",
+      "polyacrylates",
+      "acrylics"
+    ],
+    "saferAlternatives": [
+      "Gelatin",
+      "Cellulose Acetate",
+      "Natural Resins",
+      "Plant-Based Polymers",
+      "Silk Fibroin"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Alkyl-phenol",
+    "productTypes": ["Shampoo"],
+    "adverseEffects": "Reduces sperm count",
+    "riskLevel": "3",
+    "searchVariants": [
+      "alkyl-phenol",
+      "alkyl phenol",
+      "alkylphenol",
+      "alkylphenols"
+    ],
+    "saferAlternatives": [
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Sodium Coco Sulfate",
+      "Plant-Derived Surfactants",
+      "Lauryl Glucoside"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Ammonium persulfate",
+    "productTypes": ["Hair dye"],
+    "adverseEffects": "Allergic contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "ammonium persulfate",
+      "ammoniumpersulfate",
+      "ammonium persulphate",
+      "ammoniumpersulphate"
+    ],
+    "saferAlternatives": [
+      "Henna",
+      "Indigo",
+      "Cassia Obovata",
+      "Plant-Based Hair Colors",
+      "Amla Powder"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Antimony (Sb)",
+    "productTypes": ["Creams", "Foundations"],
+    "adverseEffects": "Heavy metal contaminant",
+    "riskLevel": "4",
+    "searchVariants": [
+      "antimony",
+      "antimony sb",
+      "sb",
+      "antimonyoxide"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Iron Oxides",
+      "Mica",
+      "Plant Pigments"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Arsenic (As)",
+    "productTypes": ["Creams", "Foundations", "Whitening creams", "Lipstick", "etc."],
+    "adverseEffects": "Dermatitis, skin issues, genotoxic effects, potential carcinogen, toxicity, death",
+    "riskLevel": "4",
+    "searchVariants": [
+      "arsenic",
+      "arsenic as",
+      "as",
+      "arsenicas"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Fruit Extracts",
+      "Vitamin C",
+      "Licorice Root"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Benzaldehyde",
+    "productTypes": ["Perfume", "Cologne", "Hairspray", "Deodorants", "Shampoo", "Bath soap"],
+    "adverseEffects": "Systemic effects, irritation, nausea, GI pain",
+    "riskLevel": "3",
+    "searchVariants": [
+      "benzaldehyde",
+      "benz aldehyde"
+    ],
+    "saferAlternatives": [
+      "Vanilla Extract",
+      "Almond Oil",
+      "Essential Oils Blend",
+      "Natural Aroma Compounds",
+      "Cinnamon Oil"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Benzophenone",
+    "productTypes": ["Sunscreen", "Perfume", "Nail polish", "Skin creams"],
+    "adverseEffects": "Dermatitis, skin allergies, hormone disruption",
+    "riskLevel": "4",
+    "searchVariants": [
+      "benzophenone",
+      "benzo phenone",
+      "benzophenone3",
+      "benzophenone-3"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Non-nano mineral sunscreens"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Benzyl acetate",
+    "productTypes": ["Perfume", "Shampoo", "Soap", "Hairspray", "After-shave", "Deodorants"],
+    "adverseEffects": "Eye/respiratory irritation, systemic effects, carcinogenic",
+    "riskLevel": "4",
+    "searchVariants": [
+      "benzyl acetate",
+      "benzylacetate"
+    ],
+    "saferAlternatives": [
+      "Essential Oils",
+      "Natural Fragrance Blends",
+      "Rose Oil",
+      "Jasmine Extract",
+      "Ylang Ylang Oil"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Benzyl alcohol",
+    "productTypes": ["Nail enamel remover", "general cosmetics"],
+    "adverseEffects": "Irritation, headache, nausea, vomiting, dizziness, low BP, depression",
+    "riskLevel": "3",
+    "searchVariants": [
+      "benzyl alcohol",
+      "benzylalcohol"
+    ],
+    "saferAlternatives": [
+      "Phenoxyethanol",
+      "Ethylhexylglycerin",
+      "Natural Preservatives",
+      "Potassium Sorbate",
+      "Sodium Benzoate"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Benzylparaben",
+    "productTypes": [],
+    "adverseEffects": "Banned from use in cosmetics",
+    "riskLevel": "4",
+    "searchVariants": [
+      "benzylparaben",
+      "benzyl paraben",
+      "benzyl-paraben"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Sodium Benzoate",
+      "Potassium Sorbate",
+      "Leuconostoc/Radish Root Ferment Filtrate"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Beta hydroxy acids",
+    "productTypes": ["Anti-wrinkle products", "Exfoliators"],
+    "adverseEffects": "Irritant contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "beta hydroxy acids",
+      "beta-hydroxy acids",
+      "bha",
+      "betahydroxyacids"
+    ],
+    "saferAlternatives": [
+      "Lactic Acid",
+      "Fruit Enzymes",
+      "Willow Bark Extract",
+      "Papaya Extract",
+      "Pineapple Extract"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "BHA",
+    "productTypes": ["Moisturizers", "Lipsticks", "Sunscreens", "Fragrance", "Creams"],
+    "adverseEffects": "Dermatitis, cancer, hormonal issues, autoimmunity, rashes, endocrine disruption, etc.",
+    "riskLevel": "4",
+    "searchVariants": [
+      "bha",
+      "butylated hydroxyanisole",
+      "butylatedhydroxyanisole"
+    ],
+    "saferAlternatives": [
+      "Vitamin E",
+      "Rosemary Extract",
+      "Green Tea Extract",
+      "Tocopherol",
+      "Ascorbyl Palmitate"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "BHT",
+    "productTypes": ["Moisturizers", "Lipsticks", "Soaps", "Skin creams"],
+    "adverseEffects": "Carcinogenic, hormone disruption, inflammation, suspected birth defects",
+    "riskLevel": "4",
+    "searchVariants": [
+      "bht",
+      "butylated hydroxytoluene",
+      "butylatedhydroxytoluene"
+    ],
+    "saferAlternatives": [
+      "Vitamin E",
+      "Rosemary Extract",
+      "Tocopherol",
+      "Green Tea Extract",
+      "Ascorbyl Palmitate"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Bismuth (Bi)",
+    "productTypes": ["Creams", "Foundations"],
+    "adverseEffects": "Heavy metal contaminant",
+    "riskLevel": "4",
+    "searchVariants": [
+      "bismuth",
+      "bismuth bi",
+      "bi",
+      "bismuthoxychloride"
+    ],
+    "saferAlternatives": [
+      "Mica",
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Kaolin Clay",
+      "Silica"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Blood",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram) source",
+    "riskLevel": "1",
+    "searchVariants": [
+      "blood",
+      "animal blood"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Pigments",
+      "Synthetic Pigments",
+      "Mineral Colors",
+      "Beetroot Extract",
+      "Annatto"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Butyl alcohol",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Strong irritant, toxic",
+    "riskLevel": "3",
+    "searchVariants": [
+      "butyl alcohol",
+      "butylalcohol",
+      "butanol"
+    ],
+    "saferAlternatives": [
+      "Ethyl Alcohol (plant-derived)",
+      "Benzyl Alcohol",
+      "Natural Solvents",
+      "Vegetable Glycerin",
+      "Propanediol"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Butylenes",
+    "productTypes": ["Hair sprays"],
+    "adverseEffects": "Toxic to central nervous system, kidneys",
+    "riskLevel": "4",
+    "searchVariants": [
+      "butylenes",
+      "butylene",
+      "butylene glycol",
+      "butyleneglycol"
+    ],
+    "saferAlternatives": [
+      "Propylene Glycol (plant-derived)",
+      "Pentylene Glycol",
+      "Vegetable Glycerin",
+      "Caprylyl Glycol"
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Butylparaben",
+    "productTypes": ["Foundations", "various cosmetics"],
+    "adverseEffects": "Hormone disruption, breast cancer concern, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "butylparaben",
+      "butyl paraben",
+      "butyl-paraben"
+    ],
+    "saferAlternatives": [
+      "Phenoxyethanol",
+      "Benzyl Alcohol",
+      "Sodium Benzoate",
+      "Potassium Sorbate",
+      "Ethylhexylglycerin"
+    ]
+  },
+  {
+    "id": "20",
+    "name": "Cadmium (Cd)",
+    "productTypes": ["Creams", "Foundations", "Whitening creams", "Toner", "etc."],
+    "adverseEffects": "Toxicity, genotoxic effects, carcinogen, serious health risks",
+    "riskLevel": "4",
+    "searchVariants": [
+      "cadmium",
+      "cadmium cd",
+      "cd"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Plant Pigments",
+      "Fruit Extracts",
+      "Mica"
+    ]
+  },
+  {
+    "id": "21",
+    "name": "Carbon (Black), including CI 77266",
+    "productTypes": ["Facial makeup", "Eyeshadow", "Eyeliner", "Pencil", "Mascara"],
+    "adverseEffects": "Potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "carbon black",
+      "carbonblack",
+      "ci 77266",
+      "ci77266"
+    ],
+    "saferAlternatives": [
+      "Charcoal Powder",
+      "Iron Oxides",
+      "Vegetable Carbon",
+      "Fruit Charcoal",
+      "Mica (black)"
+    ]
+  },
+  {
+    "id": "22",
+    "name": "Carrion",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "carrion"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Ingredients",
+      "Synthetic Ingredients",
+      "Halal-Certified Sources"
+    ]
+  },
+  {
+    "id": "23",
+    "name": "Cetearate",
+    "productTypes": ["PEG-containing products"],
+    "adverseEffects": "Toxic/carcinogenic due to contamination with 1,4-dioxane, ethylene glycol, ethylene oxide",
+    "riskLevel": "4",
+    "searchVariants": [
+      "cetearate",
+      "ceteareth",
+      "cetearete"
+    ],
+    "saferAlternatives": [
+      "Cetearyl Alcohol",
+      "Cetearyl Glucoside",
+      "Glyceryl Stearate",
+      "Plant-Based Emulsifiers",
+      "Sorbitan Olivate"
+    ]
+  },
+  {
+    "id": "24",
+    "name": "Ceteth compounds",
+    "productTypes": ["PEG-containing products"],
+    "adverseEffects": "Toxic/carcinogenic contamination risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ceteth compounds",
+      "ceteth",
+      "ceteths"
+    ],
+    "saferAlternatives": [
+      "Cetearyl Alcohol",
+      "Decyl Glucoside",
+      "Plant-Derived Surfactants",
+      "Lauryl Glucoside"
+    ]
+  },
+  {
+    "id": "25",
+    "name": "Chemical additives",
+    "productTypes": ["General cosmetic products"],
+    "adverseEffects": "May be harmful despite enhancing performance",
+    "riskLevel": "3",
+    "searchVariants": [
+      "chemical additives",
+      "chemicaladditives"
+    ],
+    "saferAlternatives": [
+      "Natural Preservatives",
+      "Plant Extracts",
+      "Essential Oils",
+      "Vitamin E"
+    ]
+  },
+  {
+    "id": "26",
+    "name": "Chemical synthesis",
+    "productTypes": ["Source of many cosmetic ingredients"],
+    "adverseEffects": "Can be hazardous or harmful",
+    "riskLevel": "3",
+    "searchVariants": [
+      "chemical synthesis",
+      "chemicalsynthesis"
+    ],
+    "saferAlternatives": [
+      "Plant-Derived Ingredients",
+      "Natural Extracts",
+      "Botanical Sources",
+      "Organic Compounds"
+    ]
+  },
+  {
+    "id": "27",
+    "name": "Chlorofluorocarbon propellants",
+    "productTypes": ["General aerosol cosmetics"],
+    "adverseEffects": "Banned/restricted by FDA, considered harmful",
+    "riskLevel": "4",
+    "searchVariants": [
+      "chlorofluorocarbon propellants",
+      "cfc propellants",
+      "cfcs"
+    ],
+    "saferAlternatives": [
+      "Compressed Air",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Pump Sprays"
+    ]
+  },
+  {
+    "id": "28",
+    "name": "Chloroform",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Banned/restricted by FDA, considered harmful",
+    "riskLevel": "4",
+    "searchVariants": [
+      "chloroform"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Solvents",
+      "Ethanol (plant-derived)",
+      "Vegetable Glycerin"
+    ]
+  },
+  {
+    "id": "29",
+    "name": "Chromium (Cr)",
+    "productTypes": ["Lotions", "Foundations", "Lipsticks", "Hair dyes", "Sunscreens", "Oral cosmetics"],
+    "adverseEffects": "Genotoxic effects, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "chromium",
+      "chromium cr",
+      "cr"
+    ],
+    "saferAlternatives": [
+      "Iron Oxides",
+      "Mica",
+      "Plant Pigments",
+      "Ultramarines"
+    ]
+  },
+  {
+    "id": "30",
+    "name": "Coal tar",
+    "productTypes": ["Synthetic color pigments"],
+    "adverseEffects": "Produces toxic byproducts, carcinogenic",
+    "riskLevel": "4",
+    "searchVariants": [
+      "coal tar",
+      "coaltar"
+    ],
+    "saferAlternatives": [
+      "Iron Oxides",
+      "Mica",
+      "Carmine",
+      "Beetroot Powder",
+      "Plant Pigments"
+    ]
+  },
+  {
+    "id": "31",
+    "name": "Cocamide DEA",
+    "productTypes": ["Shampoos", "Body washes"],
+    "adverseEffects": "Skin irritation, allergies, carcinogen, NDELA formation",
+    "riskLevel": "4",
+    "searchVariants": [
+      "cocamide dea",
+      "cocamide diethanolamine",
+      "cocamidedea"
+    ],
+    "saferAlternatives": [
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Sodium Cocoyl Glutamate",
+      "Lauryl Glucoside"
+    ]
+  },
+  {
+    "id": "32",
+    "name": "Colorants",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "May contain harmful heavy metals",
+    "riskLevel": "3",
+    "searchVariants": [
+      "colorants",
+      "colourants",
+      "colorant"
+    ],
+    "saferAlternatives": [
+      "Iron Oxides",
+      "Mica",
+      "Titanium Dioxide",
+      "Plant Pigments",
+      "Mineral Colors"
+    ]
+  },
+  {
+    "id": "33",
+    "name": "Copper (Cu)",
+    "productTypes": ["Creams", "Foundations"],
+    "adverseEffects": "Potential toxicity",
+    "riskLevel": "3",
+    "searchVariants": [
+      "copper",
+      "copper cu",
+      "cu"
+    ],
+    "saferAlternatives": [
+      "Iron Oxides",
+      "Mica",
+      "Natural Pigments",
+      "Ultramarines"
+    ]
+  },
+  {
+    "id": "34",
+    "name": "Coumarins",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Found to be carcinogenic",
+    "riskLevel": "4",
+    "searchVariants": [
+      "coumarins",
+      "coumarin"
+    ],
+    "saferAlternatives": [
+      "Essential Oils",
+      "Natural Fragrance Blends",
+      "Vanilla Extract",
+      "Tonka Bean Alternatives"
+    ]
+  },
+  {
+    "id": "35",
+    "name": "Cyclomethicone",
+    "productTypes": ["Skin care products"],
+    "adverseEffects": "Blocks skin functions, causes eruptions, acne",
+    "riskLevel": "2",
+    "searchVariants": [
+      "cyclomethicone",
+      "cyclo methicone",
+      "cyclomethicon"
+    ],
+    "saferAlternatives": [
+      "Squalane",
+      "Jojoba Oil",
+      "Coco Caprylate",
+      "Hemissqualane",
+      "Dicaprylyl Ether"
+    ]
+  },
+  {
+    "id": "36",
+    "name": "Cyclopentasiloxane (CD5)",
+    "productTypes": ["Mascara", "Moisturizers", "Facial treatments"],
+    "adverseEffects": "Carcinogenic, hormonal interference, fertility damage",
+    "riskLevel": "4",
+    "searchVariants": [
+      "cyclopentasiloxane",
+      "cyclopenta siloxane",
+      "d5",
+      "cd5"
+    ],
+    "saferAlternatives": [
+      "Squalane",
+      "Jojoba Oil",
+      "Plant-Derived Emollients",
+      "Coco Caprylate/Caprate",
+      "Isoamyl Laurate"
+    ]
+  },
+  {
+    "id": "37",
+    "name": "Cyclotetrasiloxane",
+    "productTypes": ["Moisturizers", "Facial treatments"],
+    "adverseEffects": "Hormonal interference, reproductive toxicity, fertility damage",
+    "riskLevel": "4",
+    "searchVariants": [
+      "cyclotetrasiloxane",
+      "cyclotetra siloxane",
+      "d4"
+    ],
+    "saferAlternatives": [
+      "Squalane",
+      "Jojoba Oil",
+      "Hemissqualane",
+      "Plant Oils",
+      "Coco Caprylate"
+    ]
+  },
+  {
+    "id": "38",
+    "name": "DEA (Diethanolamine)",
+    "productTypes": ["Shampoos", "Body washes"],
+    "adverseEffects": "Irritation, allergy, carcinogenicity, NDELA risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "dea",
+      "diethanolamine",
+      "di ethanolamine"
+    ],
+    "saferAlternatives": [
+      "Coco Glucoside",
+      "Lauryl Glucoside",
+      "Plant Surfactants",
+      "Sodium Cocoyl Glutamate"
+    ]
+  },
+  {
+    "id": "39",
+    "name": "Diazolidinyl Urea",
+    "productTypes": ["Skin creams", "Lotions"],
+    "adverseEffects": "Releases formaldehyde, causes dermatitis, irritation, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "diazolidinyl urea",
+      "diazolidinylurea"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Sodium Benzoate",
+      "Potassium Sorbate",
+      "Ethylhexylglycerin"
+    ]
+  },
+  {
+    "id": "40",
+    "name": "Dioxane",
+    "productTypes": [],
+    "adverseEffects": "Carcinogen (same as 1,4-dioxane)",
+    "riskLevel": "4",
+    "searchVariants": [
+      "dioxane",
+      "1,4-dioxane",
+      "1 4 dioxane"
+    ],
+    "saferAlternatives": [
+      "Decyl Glucoside",
+      "Coco Glucoside",
+      "Non-Ethoxylated Surfactants",
+      "Lauryl Glucoside"
+    ]
+  },
+  {
+    "id": "41",
+    "name": "DMDM Hydantoin",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Skin irritation, formaldehyde release, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "dmdm hydantoin",
+      "dmdmhydantoin"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Ethylhexylglycerin",
+      "Leuconostoc Ferment",
+      "Phenoxyethanol"
+    ]
+  },
+  {
+    "id": "42",
+    "name": "Dyes",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Toxicity concerns, often contain high levels of metallic impurities",
+    "riskLevel": "3",
+    "searchVariants": [
+      "dyes",
+      "dye",
+      "color dyes"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Dyes",
+      "Henna",
+      "Indigo",
+      "Mineral Dyes"
+    ]
+  },
+  {
+    "id": "43",
+    "name": "Ethanolamine compounds",
+    "productTypes": ["Facial makeup", "Shampoos", "Body washes"],
+    "adverseEffects": "Potential carcinogens, skin irritation, allergies",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ethanolamine compounds",
+      "ethanolamine",
+      "ethanol amines"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Surfactants",
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Sodium Cocoyl Glutamate"
+    ]
+  },
+  {
+    "id": "44",
+    "name": "Ethoxylated compounds",
+    "productTypes": ["Facial makeup", "PEG", "Laureth", "Steareth compounds"],
+    "adverseEffects": "Carcinogenic contaminants: 1,4-dioxane, ethylene glycol, ethylene oxide",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ethoxylated compounds",
+      "ethoxylatedcompounds",
+      "ethoxylated"
+    ],
+    "saferAlternatives": [
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Glyceryl Stearate",
+      "Plant Emulsifiers",
+      "Sorbitan Olivate"
+    ]
+  },
+  {
+    "id": "45",
+    "name": "Ethylene glycol (EG)",
+    "productTypes": ["Contaminant in ethoxylated compounds"],
+    "adverseEffects": "Potent poison, toxic effects",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ethylene glycol",
+      "ethylene glycol eg",
+      "eg",
+      "ethyleneglycol"
+    ],
+    "saferAlternatives": [
+      "Vegetable Glycerin",
+      "Propanediol",
+      "Pentylene Glycol",
+      "Caprylyl Glycol"
+    ]
+  },
+  {
+    "id": "46",
+    "name": "Ethylene oxide (EtO)",
+    "productTypes": ["By-product of ethoxylation"],
+    "adverseEffects": "Confirmed carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ethylene oxide",
+      "ethyleneoxide",
+      "eto",
+      "et o"
+    ],
+    "saferAlternatives": [
+      "Non-Ethoxylated Ingredients",
+      "Plant Surfactants",
+      "Glucosides"
+    ]
+  },
+  {
+    "id": "47",
+    "name": "Ethylparaben",
+    "productTypes": ["Powder/bronzer", "other cosmetics"],
+    "adverseEffects": "Potential carcinogen (permitted in specific concentrations)",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ethylparaben",
+      "ethyl paraben",
+      "ethyl-paraben"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Sodium Benzoate",
+      "Potassium Sorbate"
+    ]
+  },
+  {
+    "id": "48",
+    "name": "Formaldehyde",
+    "productTypes": ["Foundation", "Hair straighteners", "Nail polish", "Hair products"],
+    "adverseEffects": "Known carcinogen, allergic reactions, chronic fatigue, dermatitis",
+    "riskLevel": "4",
+    "searchVariants": [
+      "formaldehyde",
+      "formal dehyde"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Natural Preservatives",
+      "Potassium Sorbate"
+    ]
+  },
+  {
+    "id": "49",
+    "name": "Formaldehyde donors",
+    "productTypes": ["Mascara", "Eyeliner", "general cosmetics"],
+    "adverseEffects": "Skin irritation, formaldehyde release, potential carcinogens",
+    "riskLevel": "4",
+    "searchVariants": [
+      "formaldehyde donors",
+      "formaldehyde-donors"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Ethylhexylglycerin",
+      "Radish Root Ferment"
+    ]
+  },
+  {
+    "id": "50",
+    "name": "Forbidden animal parts",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "forbidden animal parts",
+      "forbiddenanimalparts"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Ingredients",
+      "Synthetic Ingredients",
+      "Halal Alternatives"
+    ]
+  },
+  {
+    "id": "51",
+    "name": "Fragrance",
+    "productTypes": ["Sunscreens", "Lip/hair products", "Creams", "Perfumes"],
+    "adverseEffects": "Toxicity, skin/respiratory irritation, allergies, endocrine disruption",
+    "riskLevel": "4",
+    "searchVariants": [
+      "fragrance",
+      "fragrances",
+      "parfum",
+      "perfume"
+    ],
+    "saferAlternatives": [
+      "Essential Oils",
+      "Natural Fragrance Blends",
+      "Plant Extracts",
+      "Botanical Essences"
+    ]
+  },
+  {
+    "id": "52",
+    "name": "Genetically Modified Organism (GMO)",
+    "productTypes": [],
+    "adverseEffects": "Declared najs (impure), unacceptable for Muslim consumers",
+    "riskLevel": "1",
+    "searchVariants": [
+      "gmo",
+      "genetically modified organism",
+      "geneticallymodifiedorganism"
+    ],
+    "saferAlternatives": [
+      "Non-GMO Ingredients",
+      "Organic Ingredients",
+      "Natural Sources"
+    ]
+  },
+  {
+    "id": "53",
+    "name": "Genotoxic compounds",
+    "productTypes": ["Pigments", "UV filters", "Organic compounds"],
+    "adverseEffects": "DNA damage, mutation, cancer, tumors",
+    "riskLevel": "4",
+    "searchVariants": [
+      "genotoxic compounds",
+      "genotoxiccompounds",
+      "genotoxins"
+    ],
+    "saferAlternatives": [
+      "Non-Genotoxic Pigments",
+      "Natural UV Filters",
+      "Plant-Based Compounds"
+    ]
+  },
+  {
+    "id": "54",
+    "name": "Glycolic acid",
+    "productTypes": ["Anti-wrinkle products", "Exfoliators"],
+    "adverseEffects": "Increases skin light sensitivity, cancer risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "glycolic acid",
+      "glycolicacid"
+    ],
+    "saferAlternatives": [
+      "Lactic Acid",
+      "Fruit Enzymes",
+      "Willow Bark Extract",
+      "Papaya Extract"
+    ]
+  },
+  {
+    "id": "55",
+    "name": "Heavy metals",
+    "productTypes": ["Pigments", "Creams", "Lotions", "Lipsticks", "Hair dyes", "etc."],
+    "adverseEffects": "Health risks, DNA damage, skin irritation, genotoxicity, carcinogenic, chronic toxicity",
+    "riskLevel": "4",
+    "searchVariants": [
+      "heavy metals",
+      "heavymetals"
+    ],
+    "saferAlternatives": [
+      "Iron Oxides",
+      "Mica",
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Plant Pigments"
+    ]
+  },
+  {
+    "id": "56",
+    "name": "Henna",
+    "productTypes": ["Hair dye"],
+    "adverseEffects": "Common allergen, causes allergic contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "henna"
+    ],
+    "saferAlternatives": [
+      "Indigo",
+      "Cassia Obovata",
+      "Amla",
+      "Plant-Based Hair Colors"
+    ]
+  },
+  {
+    "id": "57",
+    "name": "Human body parts",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "human body parts",
+      "humanbodyparts"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Ingredients",
+      "Synthetic Ingredients"
+    ]
+  },
+  {
+    "id": "58",
+    "name": "Hydroquinone",
+    "productTypes": ["Whitening creams"],
+    "adverseEffects": "Ochronosis, nephropathy, toxicity, irritation, health risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "hydroquinone"
+    ],
+    "saferAlternatives": [
+      "Licorice Root Extract",
+      "Vitamin C",
+      "Arbutin",
+      "Niacinamide",
+      "Kojic Acid"
+    ]
+  },
+  {
+    "id": "59",
+    "name": "Hydrogen peroxide",
+    "productTypes": ["Hair dyes"],
+    "adverseEffects": "Mutagenic with dye ingredients, allergic dermatitis",
+    "riskLevel": "4",
+    "searchVariants": [
+      "hydrogen peroxide",
+      "hydrogenperoxide"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Lighteners",
+      "Chamomile Extract",
+      "Lemon Extract",
+      "Honey"
+    ]
+  },
+  {
+    "id": "60",
+    "name": "Imidazolidinyl urea",
+    "productTypes": ["Cosmetics", "Eyeliner", "Mascara"],
+    "adverseEffects": "Formaldehyde release, irritation, dermatitis, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "imidazolidinyl urea",
+      "imidazolidinylurea"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Natural Preservatives",
+      "Potassium Sorbate"
+    ]
+  },
+  {
+    "id": "61",
+    "name": "Insects",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "insects",
+      "insect derived"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Pigments",
+      "Synthetic Pigments",
+      "Mineral Colors"
+    ]
+  },
+  {
+    "id": "62",
+    "name": "Iron",
+    "productTypes": ["Lotions", "Foundations", "Whitening creams", "Lipsticks", "Hair dyes", "Sunscreens"],
+    "adverseEffects": "Elevated levels in lipsticks, heavy metal concern",
+    "riskLevel": "3",
+    "searchVariants": [
+      "iron",
+      "iron oxides",
+      "ironoxides"
+    ],
+    "saferAlternatives": [
+      "Natural Iron Oxides (purified)",
+      "Plant Pigments",
+      "Mica"
+    ]
+  },
+  {
+    "id": "63",
+    "name": "Isopropylparaben",
+    "productTypes": [],
+    "adverseEffects": "Banned from use in cosmetics",
+    "riskLevel": "4",
+    "searchVariants": [
+      "isopropylparaben",
+      "isopropyl paraben",
+      "isopropyl-paraben"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Natural Preservatives",
+      "Sodium Benzoate"
+    ]
+  },
+  {
+    "id": "64",
+    "name": "Keratolytic agents",
+    "productTypes": ["Chemical peels (e.g., alpha/beta hydroxy acids, retinoids, kojic acid)"],
+    "adverseEffects": "Irritant contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "keratolytic agents",
+      "keratolyticagents"
+    ],
+    "saferAlternatives": [
+      "Fruit Enzymes",
+      "Willow Bark Extract",
+      "Natural Exfoliants",
+      "Papaya Enzyme"
+    ]
+  },
+  {
+    "id": "65",
+    "name": "Khamr (intoxicants)",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "khamr",
+      "intoxicants"
+    ],
+    "saferAlternatives": [
+      "Non-Alcoholic Extracts",
+      "Plant-Derived Solvents",
+      "Glycerin"
+    ]
+  },
+  {
+    "id": "66",
+    "name": "Kojic acid",
+    "productTypes": ["Skin-lightening products", "chemical peels"],
+    "adverseEffects": "Irritant contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "kojic acid",
+      "kojicacid"
+    ],
+    "saferAlternatives": [
+      "Licorice Root Extract",
+      "Arbutin",
+      "Niacinamide",
+      "Vitamin C"
+    ]
+  },
+  {
+    "id": "67",
+    "name": "Lactic acid",
+    "productTypes": ["Anti-wrinkle products", "Exfoliators"],
+    "adverseEffects": "Increased light sensitivity, potential cancer risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "lactic acid",
+      "lacticacid"
+    ],
+    "saferAlternatives": [
+      "Fruit Enzymes",
+      "Willow Bark Extract",
+      "Papaya Extract",
+      "Pineapple Extract"
+    ]
+  },
+  {
+    "id": "68",
+    "name": "Lanolin derivatives",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Common cosmetic allergen, causes allergic contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "lanolin derivatives",
+      "lanolin",
+      "lanolinderivatives"
+    ],
+    "saferAlternatives": [
+      "Shea Butter",
+      "Cocoa Butter",
+      "Jojoba Oil",
+      "Plant Butters"
+    ]
+  },
+  {
+    "id": "69",
+    "name": "Laureth compounds",
+    "productTypes": ["Facial makeup", "Foundation"],
+    "adverseEffects": "Potential carcinogen, may contain 1,4-dioxane, EG, EO contaminants",
+    "riskLevel": "4",
+    "searchVariants": [
+      "laureth compounds",
+      "laureth",
+      "laureths"
+    ],
+    "saferAlternatives": [
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Lauryl Glucoside",
+      "Plant Surfactants"
+    ]
+  },
+  {
+    "id": "70",
+    "name": "Lead (Pb)",
+    "productTypes": ["Creams", "Foundations", "Whitening creams", "Toners", "Pigments", "Lipsticks", "etc."],
+    "adverseEffects": "Toxicity, genotoxic effects, potential carcinogen, serious health risks",
+    "riskLevel": "4",
+    "searchVariants": [
+      "lead",
+      "lead pb",
+      "pb"
+    ],
+    "saferAlternatives": [
+      "Iron Oxides",
+      "Mica",
+      "Plant-Based Colors",
+      "Titanium Dioxide"
+    ]
+  },
+  {
+    "id": "71",
+    "name": "Lead acetate",
+    "productTypes": ["Hair dye"],
+    "adverseEffects": "Harmful, used as color additive",
+    "riskLevel": "4",
+    "searchVariants": [
+      "lead acetate",
+      "leadacetate"
+    ],
+    "saferAlternatives": [
+      "Henna",
+      "Indigo",
+      "Plant-Based Dyes",
+      "Cassia"
+    ]
+  },
+  {
+    "id": "72",
+    "name": "MEA (Monoethanolamine)",
+    "productTypes": ["Shampoos", "Body washes"],
+    "adverseEffects": "Skin irritation and allergy",
+    "riskLevel": "2",
+    "searchVariants": [
+      "mea",
+      "monoethanolamine",
+      "mono ethanolamine"
+    ],
+    "saferAlternatives": [
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Plant Surfactants"
+    ]
+  },
+  {
+    "id": "73",
+    "name": "Mercury (Hg)",
+    "productTypes": ["Whitening creams", "Foundations", "Pigments"],
+    "adverseEffects": "Neurological damage, nephritis, toxicity, carcinogenicity",
+    "riskLevel": "4",
+    "searchVariants": [
+      "mercury",
+      "mercury hg",
+      "hg"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Natural Brighteners",
+      "Vitamin C"
+    ]
+  },
+  {
+    "id": "74",
+    "name": "Metals",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Toxic, genotoxic, hazardous to health",
+    "riskLevel": "4",
+    "searchVariants": [
+      "metals",
+      "metal contaminants"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Ingredients",
+      "Synthetic Non-Metal Alternatives"
+    ]
+  },
+  {
+    "id": "75",
+    "name": "MDBGN-PE",
+    "productTypes": ["General cosmetic preservative"],
+    "adverseEffects": "Linked to harmful effects",
+    "riskLevel": "3",
+    "searchVariants": [
+      "mdbgn-pe",
+      "mdbgn pe",
+      "methyldibromo glutaronitrile"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Natural Preservatives"
+    ]
+  },
+  {
+    "id": "76",
+    "name": "Methylchloroisothiazolinone (MCI)",
+    "productTypes": ["Haircare", "Soaps"],
+    "adverseEffects": "Contact allergy, dermatitis, skin irritation",
+    "riskLevel": "2",
+    "searchVariants": [
+      "methylchloroisothiazolinone",
+      "methyl chloro isothiazolinone",
+      "mci"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Sodium Benzoate",
+      "Natural Preservatives",
+      "Potassium Sorbate"
+    ]
+  },
+  {
+    "id": "77",
+    "name": "Methylisothiazolinone (MI)",
+    "productTypes": ["Shampoos", "Lotions", "Conditioners"],
+    "adverseEffects": "Allergies, contact dermatitis, irritation",
+    "riskLevel": "2",
+    "searchVariants": [
+      "methylisothiazolinone",
+      "methyl isothiazolinone",
+      "mi"
+    ],
+    "saferAlternatives": [
+      "Phenoxyethanol",
+      "Ethylhexylglycerin",
+      "Leuconostoc Ferment",
+      "Benzyl Alcohol"
+    ]
+  },
+  {
+    "id": "78",
+    "name": "Methylparaben",
+    "productTypes": ["Eyeshadow", "Eyeliner", "Foundation", "etc."],
+    "adverseEffects": "Contact dermatitis, hormone disruption, allergy, breast cancer risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "methylparaben",
+      "methyl paraben",
+      "methyl-paraben"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Sodium Benzoate",
+      "Potassium Sorbate",
+      "Ethylhexylglycerin"
+    ]
+  },
+  {
+    "id": "79",
+    "name": "Microplastics",
+    "productTypes": ["Exfoliating scrubs", "Toothpaste"],
+    "adverseEffects": "Environmental harm, ingestion and absorption concerns",
+    "riskLevel": "3",
+    "searchVariants": [
+      "microplastics",
+      "micro plastics"
+    ],
+    "saferAlternatives": [
+      "Jojoba Beads",
+      "Pumice",
+      "Bamboo Powder",
+      "Walnut Shell Powder",
+      "Apricot Kernel Powder"
+    ]
+  },
+  {
+    "id": "80",
+    "name": "Mineral oil (petrolatum)",
+    "productTypes": ["Lotions", "Creams"],
+    "adverseEffects": "Skin barrier disruption, clogging, premature aging, may contain heavy metal contaminants",
+    "riskLevel": "3",
+    "searchVariants": [
+      "mineral oil",
+      "mineraloil",
+      "petrolatum"
+    ],
+    "saferAlternatives": [
+      "Jojoba Oil",
+      "Shea Butter",
+      "Coconut Oil",
+      "Squalane",
+      "Cocoa Butter"
+    ]
+  },
+  {
+    "id": "81",
+    "name": "Mutagenic compounds",
+    "productTypes": ["Oxidative hair dyes"],
+    "adverseEffects": "DNA damage, mutation, cancer risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "mutagenic compounds",
+      "mutageniccompounds"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Dyes",
+      "Henna",
+      "Indigo"
+    ]
+  },
+  {
+    "id": "82",
+    "name": "Nanoparticles",
+    "productTypes": ["Various cosmetics"],
+    "adverseEffects": "Potential skin penetration, long-term health effects, environmental impact",
+    "riskLevel": "3",
+    "searchVariants": [
+      "nanoparticles",
+      "nano particles"
+    ],
+    "saferAlternatives": [
+      "Non-Nano Zinc Oxide",
+      "Non-Nano Titanium Dioxide",
+      "Plant-Based Alternatives"
+    ]
+  },
+  {
+    "id": "83",
+    "name": "Najs (filth)",
+    "productTypes": [],
+    "adverseEffects": "Impurity contamination, unacceptable for Muslim consumers",
+    "riskLevel": "1",
+    "searchVariants": [
+      "najs",
+      "filth"
+    ],
+    "saferAlternatives": [
+      "Halal Ingredients",
+      "Clean Plant-Based"
+    ]
+  },
+  {
+    "id": "84",
+    "name": "Natural ingredients",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "May cause irritation or allergic reactions despite being natural",
+    "riskLevel": "2",
+    "searchVariants": [
+      "natural ingredients",
+      "naturalingredients"
+    ],
+    "saferAlternatives": [
+      "Hypoallergenic Natural Ingredients",
+      "Patch-Tested Botanicals"
+    ]
+  },
+  {
+    "id": "85",
+    "name": "NDEA (N-nitrosodiethylamine)",
+    "productTypes": ["Formed from DEA/TEA ingredients"],
+    "adverseEffects": "Toxic, implied carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ndea",
+      "n-nitrosodiethylamine",
+      "n nitroso diethylamine"
+    ],
+    "saferAlternatives": [
+      "Non-Amine Ingredients",
+      "Plant Surfactants"
+    ]
+  },
+  {
+    "id": "86",
+    "name": "NDELA (N-nitrosodiethanolamine)",
+    "productTypes": ["Formed from DEA/TEA ingredients"],
+    "adverseEffects": "Toxic, implied carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "ndela",
+      "n-nitrosodiethanolamine",
+      "n nitroso diethanolamine"
+    ],
+    "saferAlternatives": [
+      "Non-Amine Surfactants",
+      "Glucosides",
+      "Coco Glucoside"
+    ]
+  },
+  {
+    "id": "87",
+    "name": "Nickel (Ni)",
+    "productTypes": ["Lotions"],
+    "adverseEffects": "Allergen, carcinogen, found in high concentrations",
+    "riskLevel": "4",
+    "searchVariants": [
+      "nickel",
+      "nickel ni",
+      "ni"
+    ],
+    "saferAlternatives": [
+      "Purified Ingredients",
+      "Hypoallergenic Formulations",
+      "Nickel-Free Pigments"
+    ]
+  },
+  {
+    "id": "88",
+    "name": "Niobium (Nb)",
+    "productTypes": ["Creams", "Foundations"],
+    "adverseEffects": "Heavy metal contaminant",
+    "riskLevel": "4",
+    "searchVariants": [
+      "niobium",
+      "niobium nb",
+      "nb"
+    ],
+    "saferAlternatives": [
+      "Mica",
+      "Titanium Dioxide",
+      "Zinc Oxide"
+    ]
+  },
+  {
+    "id": "89",
+    "name": "Nitrosamines",
+    "productTypes": ["Formed by chemical reactions in products"],
+    "adverseEffects": "Carcinogenic, toxic effects",
+    "riskLevel": "4",
+    "searchVariants": [
+      "nitrosamines",
+      "nitro samines"
+    ],
+    "saferAlternatives": [
+      "Nitrosamine-Free Formulations",
+      "Plant-Based Ingredients"
+    ]
+  },
+  {
+    "id": "90",
+    "name": "o-Methoxycinnamate (OMC)",
+    "productTypes": ["Sunscreens"],
+    "adverseEffects": "Toxicity concerns",
+    "riskLevel": "3",
+    "searchVariants": [
+      "o-methoxycinnamate",
+      "o methoxycinnamate",
+      "omc"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide"
+    ]
+  },
+  {
+    "id": "91",
+    "name": "Octinoxate",
+    "productTypes": ["Sunscreens"],
+    "adverseEffects": "Toxic effects, hormonal interference",
+    "riskLevel": "4",
+    "searchVariants": [
+      "octinoxate",
+      "octin oxate"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Non-nano minerals"
+    ]
+  },
+  {
+    "id": "92",
+    "name": "Oxidative hair dyes",
+    "productTypes": ["Hair dye products"],
+    "adverseEffects": "Mutagenic, DNA damage",
+    "riskLevel": "4",
+    "searchVariants": [
+      "oxidative hair dyes",
+      "oxidativehairdyes"
+    ],
+    "saferAlternatives": [
+      "Henna",
+      "Indigo",
+      "Plant-Based Dyes"
+    ]
+  },
+  {
+    "id": "93",
+    "name": "Owlet",
+    "productTypes": ["PEG-related compound"],
+    "adverseEffects": "Toxic/carcinogenic contamination via 1,4-dioxane, ethylene glycol, ethylene oxide",
+    "riskLevel": "4",
+    "searchVariants": [
+      "owlet"
+    ],
+    "saferAlternatives": [
+      "Non-PEG Emulsifiers",
+      "Glyceryl Stearate"
+    ]
+  },
+  {
+    "id": "94",
+    "name": "Oxybenzone",
+    "productTypes": ["Sunscreens"],
+    "adverseEffects": "Hormone disruption, allergic reactions",
+    "riskLevel": "4",
+    "searchVariants": [
+      "oxybenzone",
+      "oxy benzone"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide"
+    ]
+  },
+  {
+    "id": "95",
+    "name": "p-Phenylenediamine",
+    "productTypes": ["Hair dyes"],
+    "adverseEffects": "Strong allergen, dermatitis, mutagenic, carcinogenic after oxidation",
+    "riskLevel": "4",
+    "searchVariants": [
+      "p-phenylenediamine",
+      "p phenylenediamine",
+      "ppd"
+    ],
+    "saferAlternatives": [
+      "Henna",
+      "Indigo",
+      "Cassia",
+      "Plant-Based Dyes"
+    ]
+  },
+  {
+    "id": "96",
+    "name": "Parabens (various types)",
+    "productTypes": ["Foundations", "Powders", "Mascara", "etc."],
+    "adverseEffects": "Hormone disruption, skin irritation, allergies, breast cancer risk, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "parabens",
+      "paraben"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Sodium Benzoate",
+      "Potassium Sorbate",
+      "Radish Root Ferment"
+    ]
+  },
+  {
+    "id": "97",
+    "name": "Paraformaldehyde",
+    "productTypes": ["General cosmetic preservative"],
+    "adverseEffects": "Releases formaldehyde, linked to harmful effects",
+    "riskLevel": "4",
+    "searchVariants": [
+      "paraformaldehyde",
+      "para formaldehyde"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Natural Preservatives"
+    ]
+  },
+  {
+    "id": "98",
+    "name": "Paraphenylenediamine",
+    "productTypes": ["Hair dye"],
+    "adverseEffects": "Harmful coloring agent (same as p-phenylenediamine)",
+    "riskLevel": "4",
+    "searchVariants": [
+      "paraphenylenediamine",
+      "para phenylenediamine"
+    ],
+    "saferAlternatives": [
+      "Henna",
+      "Indigo",
+      "Plant-Based Colors"
+    ]
+  },
+  {
+    "id": "99",
+    "name": "Parsol (e.g., Parsol MCX, MOX)",
+    "productTypes": ["Sunscreens"],
+    "adverseEffects": "Toxicity concerns",
+    "riskLevel": "3",
+    "searchVariants": [
+      "parsol",
+      "parsol mcx",
+      "parsol mox"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide"
+    ]
+  },
+  {
+    "id": "100",
+    "name": "PEG compounds",
+    "productTypes": ["Powder/bronzer", "Mascara", "Foundation"],
+    "adverseEffects": "Carcinogenic contamination (1,4-dioxane, ethylene glycol, ethylene oxide)",
+    "riskLevel": "4",
+    "searchVariants": [
+      "peg compounds",
+      "peg",
+      "polyethylene glycol",
+      "polyethyleneglycol"
+    ],
+    "saferAlternatives": [
+      "Vegetable Glycerin",
+      "Plant Polysaccharides",
+      "Xanthan Gum",
+      "Natural Thickeners",
+      "Guar Gum"
+    ]
+  },
+  {
+    "id": "101",
+    "name": "Peru balm",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Common allergen, causes allergic contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "peru balm",
+      "perubalm",
+      "balsam of peru"
+    ],
+    "saferAlternatives": [
+      "Vanilla Extract",
+      "Benzoin Resin",
+      "Natural Fragrances"
+    ]
+  },
+  {
+    "id": "102",
+    "name": "Petrolatum",
+    "productTypes": ["Lotions", "Creams"],
+    "adverseEffects": "Carcinogenic when contaminated, disrupts skin function",
+    "riskLevel": "4",
+    "searchVariants": [
+      "petrolatum",
+      "petro latum"
+    ],
+    "saferAlternatives": [
+      "Shea Butter",
+      "Cocoa Butter",
+      "Jojoba Oil",
+      "Beeswax",
+      "Plant Butters"
+    ]
+  },
+  {
+    "id": "103",
+    "name": "Phenols",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Potential health risks",
+    "riskLevel": "3",
+    "searchVariants": [
+      "phenols",
+      "phenol"
+    ],
+    "saferAlternatives": [
+      "Plant-Derived Antioxidants",
+      "Vitamin E"
+    ]
+  },
+  {
+    "id": "104",
+    "name": "Phenoxyethanol",
+    "productTypes": ["Mascara", "general cosmetics"],
+    "adverseEffects": "Allergic contact dermatitis, harmful effects",
+    "riskLevel": "2",
+    "searchVariants": [
+      "phenoxyethanol",
+      "phenoxy ethanol"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Ethylhexylglycerin",
+      "Natural Preservatives",
+      "Potassium Sorbate"
+    ]
+  },
+  {
+    "id": "105",
+    "name": "Phthalate",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Developmental/reproductive toxicity, hormone disruption",
+    "riskLevel": "4",
+    "searchVariants": [
+      "phthalate",
+      "phthalates"
+    ],
+    "saferAlternatives": [
+      "Essential Oils",
+      "Natural Fragrance",
+      "Plant-Based Plasticizers"
+    ]
+  },
+  {
+    "id": "106",
+    "name": "Phthalates",
+    "productTypes": ["Plastics", "Fragrances"],
+    "adverseEffects": "Endocrine disruption, infertility, reproductive disorders, fetal death",
+    "riskLevel": "4",
+    "searchVariants": [
+      "phthalates",
+      "phtha lates"
+    ],
+    "saferAlternatives": [
+      "Essential Oils",
+      "Phthalate-Free Fragrances",
+      "Plant-Based Plasticizers",
+      "Natural Scents"
+    ]
+  },
+  {
+    "id": "107",
+    "name": "Pig and its derivatives",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "pig",
+      "pig derivatives",
+      "porcine"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Derivatives",
+      "Synthetic Derivatives",
+      "Halal Alternatives"
+    ]
+  },
+  {
+    "id": "108",
+    "name": "Pigments",
+    "productTypes": ["Eyeliner", "Foundation", "general cosmetics"],
+    "adverseEffects": "Heavy metals, genotoxic effects, DNA damage, toxic byproducts, carcinogenic",
+    "riskLevel": "4",
+    "searchVariants": [
+      "pigments",
+      "pig ment"
+    ],
+    "saferAlternatives": [
+      "Iron Oxides",
+      "Mica",
+      "Plant Pigments",
+      "Mineral Pigments"
+    ]
+  },
+  {
+    "id": "109",
+    "name": "Plant-derived components",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "May cause irritation or allergic reactions",
+    "riskLevel": "2",
+    "searchVariants": [
+      "plant-derived components",
+      "plant derived",
+      "plantcomponents"
+    ],
+    "saferAlternatives": [
+      "Hypoallergenic Plant Components",
+      "Tested Botanicals"
+    ]
+  },
+  {
+    "id": "110",
+    "name": "Predatory animals",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "predatory animals",
+      "predatoryanimals"
+    ],
+    "saferAlternatives": [
+      "Plant Sources",
+      "Synthetic Sources"
+    ]
+  },
+  {
+    "id": "111",
+    "name": "Preservatives (general)",
+    "productTypes": ["Eyeliner", "Foundation", "general cosmetics"],
+    "adverseEffects": "Toxicity, cancer, reproductive/developmental issues, allergies, formaldehyde release",
+    "riskLevel": "4",
+    "searchVariants": [
+      "preservatives",
+      "preservative"
+    ],
+    "saferAlternatives": [
+      "Natural Preservatives",
+      "Benzyl Alcohol",
+      "Phenoxyethanol"
+    ]
+  },
+  {
+    "id": "112",
+    "name": "Prohibited/restricted chemicals",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "prohibited chemicals",
+      "restricted chemicals"
+    ],
+    "saferAlternatives": [
+      "Allowed Ingredients",
+      "Natural Alternatives"
+    ]
+  },
+  {
+    "id": "113",
+    "name": "Propylparaben",
+    "productTypes": ["Lotions", "Deodorants", "Eyeshadow", "Foundation", "etc."],
+    "adverseEffects": "Hormone disruption, breast cancer, skin irritation, allergies, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "propylparaben",
+      "propyl paraben",
+      "propyl-paraben"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Natural Preservatives",
+      "Sodium Benzoate"
+    ]
+  },
+  {
+    "id": "114",
+    "name": "Propylene glycol",
+    "productTypes": ["Eyeliner"],
+    "adverseEffects": "Common allergen, causes allergic contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "propylene glycol",
+      "propyleneglycol"
+    ],
+    "saferAlternatives": [
+      "Vegetable Glycerin",
+      "Pentylene Glycol",
+      "Caprylyl Glycol"
+    ]
+  },
+  {
+    "id": "115",
+    "name": "Quaternium-15",
+    "productTypes": ["Mascara"],
+    "adverseEffects": "Formaldehyde donor, potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "quaternium-15",
+      "quaternium 15"
+    ],
+    "saferAlternatives": [
+      "Benzyl Alcohol",
+      "Phenoxyethanol",
+      "Ethylhexylglycerin"
+    ]
+  },
+  {
+    "id": "116",
+    "name": "Reptiles",
+    "productTypes": [],
+    "adverseEffects": "Forbidden (haram)",
+    "riskLevel": "1",
+    "searchVariants": [
+      "reptiles",
+      "reptile derived"
+    ],
+    "saferAlternatives": [
+      "Plant-Based",
+      "Synthetic"
+    ]
+  },
+  {
+    "id": "117",
+    "name": "Resorcinol",
+    "productTypes": ["Hair dyes", "Acne treatments"],
+    "adverseEffects": "Irritation, allergies, thyroid dysfunction, harmful ingredient",
+    "riskLevel": "3",
+    "searchVariants": [
+      "resorcinol"
+    ],
+    "saferAlternatives": [
+      "Willow Bark Extract",
+      "Tea Tree Oil",
+      "Salicylic Acid (natural)"
+    ]
+  },
+  {
+    "id": "118",
+    "name": "Retinoids",
+    "productTypes": ["Chemical peels"],
+    "adverseEffects": "Irritant contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "retinoids",
+      "retino id"
+    ],
+    "saferAlternatives": [
+      "Bakuchiol",
+      "Plant Retinol Alternatives",
+      "Rosehip Oil"
+    ]
+  },
+  {
+    "id": "119",
+    "name": "Shellac",
+    "productTypes": ["Mascara"],
+    "adverseEffects": "Common allergen, causes allergic contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "shellac"
+    ],
+    "saferAlternatives": [
+      "Plant Waxes",
+      "Beeswax",
+      "Candelilla Wax"
+    ]
+  },
+  {
+    "id": "120",
+    "name": "Silica (e.g., Silica Silylate)",
+    "productTypes": ["Eyeshadow", "Eyeliner", "Mascara", "Foundation", "Concealer"],
+    "adverseEffects": "Potential carcinogen",
+    "riskLevel": "4",
+    "searchVariants": [
+      "silica",
+      "silica silylate",
+      "silicasilylate"
+    ],
+    "saferAlternatives": [
+      "Rice Powder",
+      "Cornstarch",
+      "Arrowroot Powder"
+    ]
+  },
+  {
+    "id": "121",
+    "name": "Silicon-derived emollients",
+    "productTypes": ["Lotions", "Creams", "Moisturizers", "etc."],
+    "adverseEffects": "Disrupt skin function, cause eruptions, acne, can contain heavy metals",
+    "riskLevel": "3",
+    "searchVariants": [
+      "silicon-derived emollients",
+      "silicon derived",
+      "silicone emollients"
+    ],
+    "saferAlternatives": [
+      "Jojoba Oil",
+      "Squalane",
+      "Plant Oils",
+      "Shea Butter"
+    ]
+  },
+  {
+    "id": "122",
+    "name": "Siloxanes (e.g., Cyclotetra/pentasiloxane)",
+    "productTypes": ["Moisturizers", "Facial treatments"],
+    "adverseEffects": "Hormone interference, reproductive toxicity, fertility damage",
+    "riskLevel": "4",
+    "searchVariants": [
+      "siloxanes",
+      "siloxane",
+      "cyclotetra siloxane",
+      "cyclopenta siloxane"
+    ],
+    "saferAlternatives": [
+      "Squalane",
+      "Jojoba Oil",
+      "Plant Emollients",
+      "Hemissqualane"
+    ]
+  },
+  {
+    "id": "123",
+    "name": "SLS (Sodium Lauryl Sulfate)",
+    "productTypes": ["Shampoos", "Body washes"],
+    "adverseEffects": "Skin and eye irritation, allergies, transepidermal water loss, allergic dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "sls",
+      "sodium lauryl sulfate",
+      "sodiumlaurylsulfate"
+    ],
+    "saferAlternatives": [
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Sodium Cocoyl Glutamate",
+      "Sodium Coco Sulfate"
+    ]
+  },
+  {
+    "id": "124",
+    "name": "Sodium Laureth Sulfate",
+    "productTypes": ["PEG-related products"],
+    "adverseEffects": "Contaminated with 1,4-dioxane, ethylene glycol, ethylene oxide; toxic/carcinogenic risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "sodium laureth sulfate",
+      "sodiumlaurethsulfate",
+      "sles"
+    ],
+    "saferAlternatives": [
+      "Sodium Coco Sulfate",
+      "Coco Glucoside",
+      "Decyl Glucoside",
+      "Lauryl Glucoside"
+    ]
+  },
+  {
+    "id": "125",
+    "name": "Sorbeth-20 beeswax",
+    "productTypes": ["Eyeliner"],
+    "adverseEffects": "Ethoxylated compound, potential carcinogenic contaminant",
+    "riskLevel": "4",
+    "searchVariants": [
+      "sorbeth-20 beeswax",
+      "sorbeth 20 beeswax",
+      "sorbeth20beeswax"
+    ],
+    "saferAlternatives": [
+      "Beeswax (non-ethoxylated)",
+      "Candelilla Wax",
+      "Plant Waxes"
+    ]
+  },
+  {
+    "id": "126",
+    "name": "Stearalkonium chloride",
+    "productTypes": ["Hair conditioners", "Creams"],
+    "adverseEffects": "Toxic chemical, causes allergic reactions",
+    "riskLevel": "3",
+    "searchVariants": [
+      "stearalkonium chloride",
+      "stearalkoniumchloride"
+    ],
+    "saferAlternatives": [
+      "Behentrimonium Methosulfate",
+      "Plant-Based Conditioners",
+      "Coconut Oil"
+    ]
+  },
+  {
+    "id": "127",
+    "name": "Steareth compounds",
+    "productTypes": ["Mascara"],
+    "adverseEffects": "Ethoxylated compounds, potential carcinogens, may contain 1,4-dioxane, EG, EO",
+    "riskLevel": "4",
+    "searchVariants": [
+      "steareth compounds",
+      "steareth",
+      "steareths"
+    ],
+    "saferAlternatives": [
+      "Glyceryl Stearate",
+      "Cetearyl Glucoside",
+      "Plant Emulsifiers"
+    ]
+  },
+  {
+    "id": "128",
+    "name": "Steroid",
+    "productTypes": ["Skin-lightening products"],
+    "adverseEffects": "Side effects, potential health risks",
+    "riskLevel": "3",
+    "searchVariants": [
+      "steroid",
+      "steroids"
+    ],
+    "saferAlternatives": [
+      "Natural Skin Lighteners",
+      "Vitamin C",
+      "Licorice Extract"
+    ]
+  },
+  {
+    "id": "129",
+    "name": "Sunscreen chemicals",
+    "productTypes": ["Sunscreens"],
+    "adverseEffects": "Skin allergies, hormone disruption",
+    "riskLevel": "4",
+    "searchVariants": [
+      "sunscreen chemicals",
+      "chemical sunscreens"
+    ],
+    "saferAlternatives": [
+      "Zinc Oxide",
+      "Titanium Dioxide",
+      "Mineral Sunscreens"
+    ]
+  },
+  {
+    "id": "130",
+    "name": "Surfactants",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Various levels of toxicity",
+    "riskLevel": "3",
+    "searchVariants": [
+      "surfactants",
+      "surfactant"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Surfactants",
+      "Coco Glucoside",
+      "Decyl Glucoside"
+    ]
+  },
+  {
+    "id": "131",
+    "name": "Synthetic ingredients",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Can be harmful/hazardous, may affect halal status, potential irritants/allergens",
+    "riskLevel": "3",
+    "searchVariants": [
+      "synthetic ingredients",
+      "syntheticingredients"
+    ],
+    "saferAlternatives": [
+      "Natural Ingredients",
+      "Plant-Based",
+      "Organic Compounds"
+    ]
+  },
+  {
+    "id": "132",
+    "name": "Synthetic color pigments",
+    "productTypes": ["General cosmetics (coal tar-based)"],
+    "adverseEffects": "Heavy metals, toxic byproducts, carcinogenic effects",
+    "riskLevel": "4",
+    "searchVariants": [
+      "synthetic color pigments",
+      "syntheticcolorpigments"
+    ],
+    "saferAlternatives": [
+      "Plant-Based Pigments",
+      "Mineral Pigments",
+      "Iron Oxides"
+    ]
+  },
+  {
+    "id": "133",
+    "name": "Synthetic preservatives",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Linked to harmful effects, skin irritation, allergies",
+    "riskLevel": "3",
+    "searchVariants": [
+      "synthetic preservatives",
+      "syntheticpreservatives"
+    ],
+    "saferAlternatives": [
+      "Natural Preservatives",
+      "Benzyl Alcohol",
+      "Phenoxyethanol"
+    ]
+  },
+  {
+    "id": "134",
+    "name": "Talc",
+    "productTypes": ["Foundation", "Powders", "Eyeshadow", "Blushes"],
+    "adverseEffects": "Lung issues (inhalation), ovarian cancer risk",
+    "riskLevel": "4",
+    "searchVariants": [
+      "talc",
+      "tal cum"
+    ],
+    "saferAlternatives": [
+      "Cornstarch",
+      "Rice Powder",
+      "Arrowroot Powder",
+      "Kaolin Clay",
+      "Mica"
+    ]
+  },
+  {
+    "id": "135",
+    "name": "Tantalum (Ta)",
+    "productTypes": ["Creams", "Foundations"],
+    "adverseEffects": "Heavy metal contaminant",
+    "riskLevel": "4",
+    "searchVariants": [
+      "tantalum",
+      "tantalum ta",
+      "ta"
+    ],
+    "saferAlternatives": [
+      "Mica",
+      "Kaolin Clay",
+      "Zinc Oxide"
+    ]
+  },
+  {
+    "id": "136",
+    "name": "TEA (Triethanolamine)",
+    "productTypes": ["Shampoos", "Body washes", "Mascara"],
+    "adverseEffects": "Skin irritation, allergy, carcinogenicity, forms NDELA and NDEA",
+    "riskLevel": "4",
+    "searchVariants": [
+      "tea",
+      "triethanolamine",
+      "tri ethanolamine"
+    ],
+    "saferAlternatives": [
+      "Plant-Based pH Adjusters",
+      "Sodium Hydroxide (in low concentrations)",
+      "Citric Acid"
+    ]
+  },
+  {
+    "id": "137",
+    "name": "Tellurium (Te)",
+    "productTypes": ["Creams", "Foundations"],
+    "adverseEffects": "Heavy metal contaminant",
+    "riskLevel": "4",
+    "searchVariants": [
+      "tellurium",
+      "tellurium te",
+      "te"
+    ],
+    "saferAlternatives": [
+      "Mica",
+      "Titanium Dioxide",
+      "Zinc Oxide"
+    ]
+  },
+  {
+    "id": "138",
+    "name": "Toluene",
+    "productTypes": ["Hair dyes", "Nail polish"],
+    "adverseEffects": "Nervous system damage, developmental problems",
+    "riskLevel": "4",
+    "searchVariants": [
+      "toluene"
+    ],
+    "saferAlternatives": [
+      "Toluene-Free Solvents",
+      "Ethyl Acetate",
+      "Butyl Acetate"
+    ]
+  },
+  {
+    "id": "139",
+    "name": "Tosylamide/formaldehyde resin",
+    "productTypes": ["Nail products"],
+    "adverseEffects": "Common allergen, causes allergic contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "tosylamide/formaldehyde resin",
+      "tosylamide formaldehyde resin",
+      "tsfr"
+    ],
+    "saferAlternatives": [
+      "Natural Resins",
+      "Plant-Based Resins",
+      "Hypoallergenic Resins"
+    ]
+  },
+  {
+    "id": "140",
+    "name": "Toxic chemicals",
+    "productTypes": ["General cosmetics"],
+    "adverseEffects": "Linked to cancer, allergies, hormone disruption, chronic health risks",
+    "riskLevel": "4",
+    "searchVariants": [
+      "toxic chemicals",
+      "toxicchemicals"
+    ],
+    "saferAlternatives": [
+      "Natural Ingredients",
+      "Plant-Based",
+      "Non-Toxic Alternatives"
+    ]
+  },
+  {
+    "id": "141",
+    "name": "Trichloroacetic acid",
+    "productTypes": ["Chemical peels"],
+    "adverseEffects": "Irritant contact dermatitis",
+    "riskLevel": "2",
+    "searchVariants": [
+      "trichloroacetic acid",
+      "trichloroaceticacid",
+      "tca"
+    ],
+    "saferAlternatives": [
+      "Fruit Enzymes",
+      "Lactic Acid",
+      "Glycolic Acid (milder)"
+    ]
+  },
+  {
+    "id": "142",
+    "name": "Triclosan",
+    "productTypes": ["Antibacterial soaps", "Toothpaste"],
+    "adverseEffects": "Hormone disruption, antibiotic resistance",
+    "riskLevel": "4",
+    "searchVariants": [
+      "triclosan"
+    ],
+    "saferAlternatives": [
+      "Tea Tree Oil",
+      "Essential Oils",
+      "Natural Antimicrobials",
+      "Silver Ions"
+    ]
+  }
+]
